@@ -1,0 +1,27 @@
+{
+  "date": "2026-08-05 22:04:08",
+  "model_name": "CompactUNet",
+  "device": "mps",
+  "seed": 42,
+  "epochs": 28,
+  "training_time_seconds": 337.07,
+  "avg_training_speed": 16.61,
+  "optimizer": "AdamW",
+  "scheduler": "CosineAnnealingLR",
+  "learning_rate": 0.001,
+  "best_epoch": 19,
+  "best_threshold": 0.55,
+  "model_parameters": 7850177,
+  "training_samples": 200,
+  "validation_samples": 27,
+  "feature_channels": [
+    "VV_dB",
+    "VH_dB",
+    "ratio_dB",
+    "NDPI",
+    "GLCM_contrast"
+  ],
+  "best_val_iou": 0.8048,
+  "best_val_f1": 0.8919,
+  "early_stopping_reason": "Early stopping triggered at epoch 28 (no IoU improvement for 10 epochs)."
+}

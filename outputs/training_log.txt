@@ -1,0 +1,43 @@
+=== SAR FLOOD MAPPING TRAINING LOG ===
+Date: 2026-08-05 21:29:40
+Device: mps
+Train chips (8): ['Bolivia_103757_S1Hand', 'Bolivia_129334_S1Hand', 'Bolivia_195474_S1Hand', 'Bolivia_23014_S1Hand', 'Bolivia_233925_S1Hand', 'Bolivia_242570_S1Hand', 'Bolivia_290290_S1Hand', 'Bolivia_294583_S1Hand']
+Val chips (3): ['Bolivia_312675_S1Hand', 'Bolivia_314919_S1Hand', 'Bolivia_360519_S1Hand']
+Channel Means: [-10.186607360839844, -16.589765548706055, 6.403158664703369, 0.6098946928977966, 0.0023702890612185]
+Channel Stds : [4.285091876983643, 4.843132019042969, 1.9272013902664185, 0.12453293800354004, 0.005096770357340574]
+Class Balance: water=263,390, land=1,194,464, pos_weight=4.53
+Model Params: 7,850,177
+---------------------------------------------------------------------------
+  Ep 001/50  train_loss=0.6570  val_loss=0.5555  val_IoU=0.7089  val_F1=0.8296  rec=0.9499  prec=0.7364  lr=0.001000  [10.8s]  ★ Best IoU
+  Ep 002/50  train_loss=0.5489  val_loss=0.4903  val_IoU=0.7253  val_F1=0.8408  rec=0.9563  prec=0.7502  lr=0.000999  [10.0s]  ★ Best IoU
+  Ep 003/50  train_loss=0.4973  val_loss=0.6187  val_IoU=0.6912  val_F1=0.8174  rec=0.9768  prec=0.7027  lr=0.000996  [9.9s]
+  Ep 004/50  train_loss=0.4395  val_loss=0.4285  val_IoU=0.7649  val_F1=0.8668  rec=0.9332  prec=0.8092  lr=0.000991  [9.8s]  ★ Best IoU
+  Ep 005/50  train_loss=0.4543  val_loss=0.4623  val_IoU=0.7301  val_F1=0.8440  rec=0.9656  prec=0.7496  lr=0.000984  [9.9s]
+  Ep 006/50  train_loss=0.4180  val_loss=0.4540  val_IoU=0.7653  val_F1=0.8670  rec=0.9472  prec=0.7993  lr=0.000976  [10.3s]  ★ Best IoU
+  Ep 007/50  train_loss=0.3908  val_loss=0.5016  val_IoU=0.7542  val_F1=0.8599  rec=0.8198  prec=0.9041  lr=0.000965  [10.0s]
+  Ep 008/50  train_loss=0.3883  val_loss=0.4054  val_IoU=0.7404  val_F1=0.8509  rec=0.9491  prec=0.7710  lr=0.000952  [10.3s]
+  Ep 009/50  train_loss=0.3340  val_loss=0.3433  val_IoU=0.7784  val_F1=0.8754  rec=0.9361  prec=0.8221  lr=0.000938  [11.7s]  ★ Best IoU
+  Ep 010/50  train_loss=0.3484  val_loss=0.6552  val_IoU=0.4804  val_F1=0.6491  rec=0.5284  prec=0.8411  lr=0.000922  [13.4s]
+  Ep 011/50  train_loss=0.3018  val_loss=0.3645  val_IoU=0.8012  val_F1=0.8896  rec=0.8956  prec=0.8837  lr=0.000905  [14.7s]  ★ Best IoU
+  Ep 012/50  train_loss=0.3470  val_loss=0.3993  val_IoU=0.7602  val_F1=0.8638  rec=0.8651  prec=0.8624  lr=0.000885  [14.1s]
+  Ep 013/50  train_loss=0.3593  val_loss=0.3537  val_IoU=0.7847  val_F1=0.8794  rec=0.9207  prec=0.8416  lr=0.000864  [14.6s]
+  Ep 014/50  train_loss=0.3291  val_loss=0.3381  val_IoU=0.7964  val_F1=0.8867  rec=0.9113  prec=0.8634  lr=0.000842  [14.8s]
+  Ep 015/50  train_loss=0.2614  val_loss=0.4307  val_IoU=0.7627  val_F1=0.8654  rec=0.8294  prec=0.9047  lr=0.000819  [14.8s]
+  Ep 016/50  train_loss=0.2991  val_loss=0.4031  val_IoU=0.7427  val_F1=0.8523  rec=0.8626  prec=0.8423  lr=0.000794  [14.3s]
+  Ep 017/50  train_loss=0.3029  val_loss=0.3868  val_IoU=0.7929  val_F1=0.8845  rec=0.8884  prec=0.8807  lr=0.000768  [14.1s]
+  Ep 018/50  train_loss=0.3032  val_loss=0.3860  val_IoU=0.7833  val_F1=0.8785  rec=0.8996  prec=0.8583  lr=0.000741  [14.0s]
+  Ep 019/50  train_loss=0.3289  val_loss=0.3253  val_IoU=0.8033  val_F1=0.8909  rec=0.9277  prec=0.8570  lr=0.000713  [13.6s]  ★ Best IoU
+  Ep 020/50  train_loss=0.2602  val_loss=0.3421  val_IoU=0.7928  val_F1=0.8844  rec=0.9036  prec=0.8660  lr=0.000684  [13.6s]
+  Ep 021/50  train_loss=0.3012  val_loss=0.4752  val_IoU=0.7403  val_F1=0.8507  rec=0.8118  prec=0.8936  lr=0.000655  [13.7s]
+  Ep 022/50  train_loss=0.2575  val_loss=0.3924  val_IoU=0.7808  val_F1=0.8769  rec=0.8863  prec=0.8678  lr=0.000624  [13.4s]
+  Ep 023/50  train_loss=0.3325  val_loss=0.3967  val_IoU=0.7728  val_F1=0.8718  rec=0.8638  prec=0.8801  lr=0.000594  [13.4s]
+  Ep 024/50  train_loss=0.3376  val_loss=0.4594  val_IoU=0.7130  val_F1=0.8324  rec=0.7975  prec=0.8705  lr=0.000563  [13.6s]
+  Ep 025/50  train_loss=0.2826  val_loss=0.4984  val_IoU=0.7171  val_F1=0.8352  rec=0.7912  prec=0.8845  lr=0.000531  [13.3s]
+  Ep 026/50  train_loss=0.3039  val_loss=0.4182  val_IoU=0.7602  val_F1=0.8638  rec=0.8607  prec=0.8669  lr=0.000500  [13.5s]
+  Ep 027/50  train_loss=0.2357  val_loss=0.5830  val_IoU=0.6446  val_F1=0.7839  rec=0.6809  prec=0.9236  lr=0.000469  [16.2s]
+  Ep 028/50  train_loss=0.3139  val_loss=0.3574  val_IoU=0.7718  val_F1=0.8712  rec=0.8997  prec=0.8445  lr=0.000437  [13.9s]
+  Early stop at epoch 28 (no IoU improvement for 10 epochs).
+---------------------------------------------------------------------------
+Training Complete. Total Runtime: 365.9s
+Post-Training Stable Optimal Threshold T* = 0.55
+Best Val IoU (at T*): 0.8048  |  F1: 0.8919

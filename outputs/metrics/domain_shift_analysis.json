@@ -1,0 +1,42 @@
+{
+  "VV_dB": {
+    "jsd": 0.0634,
+    "wasserstein_distance": 2.8711,
+    "bolivia_mean": -12.0032,
+    "india_mean": -9.1345,
+    "bolivia_std": 6.303,
+    "india_std": 4.5552
+  },
+  "VH_dB": {
+    "jsd": 0.0658,
+    "wasserstein_distance": 2.3125,
+    "bolivia_mean": -18.1603,
+    "india_mean": -15.8537,
+    "bolivia_std": 6.29,
+    "india_std": 4.4395
+  },
+  "ratio_dB": {
+    "jsd": 0.0316,
+    "wasserstein_distance": 0.5934,
+    "bolivia_mean": 6.1572,
+    "india_mean": 6.7192,
+    "bolivia_std": 1.8783,
+    "india_std": 1.73
+  },
+  "NDPI": {
+    "jsd": 0.035,
+    "wasserstein_distance": 0.0426,
+    "bolivia_mean": 0.5932,
+    "india_mean": 0.6349,
+    "bolivia_std": 0.1233,
+    "india_std": 0.1119
+  },
+  "GLCM_contrast": {
+    "jsd": 0.0312,
+    "wasserstein_distance": 0.0016,
+    "bolivia_mean": 0.0021,
+    "india_mean": 0.0036,
+    "bolivia_std": 0.0051,
+    "india_std": 0.006
+  }
+}

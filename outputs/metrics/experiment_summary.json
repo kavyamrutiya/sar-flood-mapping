@@ -1,0 +1,12 @@
+{
+  "seed": 42,
+  "python_version": "3.13.9 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 19:11:29) [Clang 20.1.8 ]",
+  "torch_version": "2.13.0",
+  "device": "mps",
+  "training_time_seconds": 365.89,
+  "best_epoch": 19,
+  "best_threshold": 0.55,
+  "model_parameters": 7850177,
+  "best_val_iou": 0.8048,
+  "best_val_f1": 0.8919
+}

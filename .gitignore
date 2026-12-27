@@ -1,0 +1,13 @@
+# Environments and caches
+venv/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Dataset (download with code/01_download_data.py)
+data/
+
+# Large generated files (recreate with code/05_train.py and code/06_evaluate.py)
+*.pth
+outputs/predictions/**/*.npy

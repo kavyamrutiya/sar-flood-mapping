@@ -1,0 +1,17 @@
+{
+  "num_train_chips": 8,
+  "num_val_chips": 3,
+  "num_test_chips": 3,
+  "num_xdomain_chips": 68,
+  "total_chips": 82,
+  "average_chip_size": "512 x 512 pixels",
+  "spatial_resolution": "10 meters",
+  "num_channels": 5,
+  "feature_names": [
+    "VV_dB",
+    "VH_dB",
+    "ratio_dB",
+    "NDPI",
+    "GLCM_contrast"
+  ]
+}

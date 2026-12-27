@@ -1,0 +1,8 @@
+{
+  "best_threshold": 0.55,
+  "val_iou": 0.8048,
+  "val_f1": 0.8919,
+  "val_precision": 0.8655,
+  "val_recall": 0.9199,
+  "best_epoch": 19
+}

@@ -1,0 +1,200 @@
+{
+  "domain": "Bolivia (in-domain held-out test)",
+  "threshold_used": 0.55,
+  "overall_accuracy": 0.9541,
+  "iou": 0.7562,
+  "kappa": 0.8338,
+  "f1": 0.8612,
+  "precision": 0.8101,
+  "recall": 0.919,
+  "confusion_matrix": [
+    [
+      444016,
+      18227
+    ],
+    [
+      6852,
+      77778
+    ]
+  ],
+  "calibration": {
+    "brier_score": 0.0344,
+    "ece": 0.0382
+  },
+  "report_A_all_chips": {
+    "TP": 77778,
+    "FP": 18227,
+    "FN": 6852,
+    "TN": 444016,
+    "precision": 0.8101,
+    "recall": 0.919,
+    "f1": 0.8612,
+    "iou": 0.7562,
+    "overall_accuracy": 0.9541,
+    "kappa": 0.8338,
+    "confusion_matrix": [
+      [
+        444016,
+        18227
+      ],
+      [
+        6852,
+        77778
+      ]
+    ]
+  },
+  "report_B_chips_gt_100_water_px": {
+    "TP": 77778,
+    "FP": 18227,
+    "FN": 6847,
+    "TN": 253056,
+    "precision": 0.8101,
+    "recall": 0.9191,
+    "f1": 0.8612,
+    "iou": 0.7562,
+    "overall_accuracy": 0.9295,
+    "kappa": 0.8142,
+    "confusion_matrix": [
+      [
+        253056,
+        18227
+      ],
+      [
+        6847,
+        77778
+      ]
+    ]
+  },
+  "metrics_with_ci": {
+    "iou": {
+      "mean": 0.7142,
+      "ci_95": [
+        0.0,
+        0.7673
+      ],
+      "display": "0.7142 (95% CI: 0.0000 \u2013 0.7673)"
+    },
+    "f1": {
+      "mean": 0.8202,
+      "ci_95": [
+        0.0,
+        0.8683
+      ],
+      "display": "0.8202 (95% CI: 0.0000 \u2013 0.8683)"
+    },
+    "precision": {
+      "mean": 0.7816,
+      "ci_95": [
+        0.0,
+        0.813
+      ],
+      "display": "0.7816 (95% CI: 0.0000 \u2013 0.8130)"
+    },
+    "recall": {
+      "mean": 0.864,
+      "ci_95": [
+        0.0,
+        0.9361
+      ],
+      "display": "0.8640 (95% CI: 0.0000 \u2013 0.9361)"
+    },
+    "overall_accuracy": {
+      "mean": 0.9523,
+      "ci_95": [
+        0.8694,
+        1.0
+      ],
+      "display": "0.9523 (95% CI: 0.8694 \u2013 1.0000)"
+    },
+    "kappa": {
+      "mean": 0.7877,
+      "ci_95": [
+        0.0,
+        0.8462
+      ],
+      "display": "0.7877 (95% CI: 0.0000 \u2013 0.8462)"
+    }
+  },
+  "validation_per_chip": [
+    {
+      "chip_name": "Bolivia_312675_S1Hand",
+      "split": "validation",
+      "water_pixels": 9575,
+      "land_pixels": 148433,
+      "water_pct": 6.06,
+      "iou": 0.557,
+      "precision": 0.6617,
+      "recall": 0.7787,
+      "f1": 0.7154,
+      "accuracy": 0.9625,
+      "threshold_used": 0.55
+    },
+    {
+      "chip_name": "Bolivia_314919_S1Hand",
+      "split": "validation",
+      "water_pixels": 83678,
+      "land_pixels": 105167,
+      "water_pct": 44.31,
+      "iou": 0.8229,
+      "precision": 0.8649,
+      "recall": 0.9442,
+      "f1": 0.9028,
+      "accuracy": 0.9099,
+      "threshold_used": 0.55
+    },
+    {
+      "chip_name": "Bolivia_360519_S1Hand",
+      "split": "validation",
+      "water_pixels": 2801,
+      "land_pixels": 251290,
+      "water_pct": 1.1,
+      "iou": 0.2128,
+      "precision": 0.3101,
+      "recall": 0.4041,
+      "f1": 0.351,
+      "accuracy": 0.9835,
+      "threshold_used": 0.55
+    }
+  ],
+  "test_per_chip": [
+    {
+      "chip_name": "Bolivia_432776_S1Hand",
+      "split": "test",
+      "water_pixels": 72145,
+      "land_pixels": 84744,
+      "water_pct": 45.98,
+      "iou": 0.7673,
+      "precision": 0.8097,
+      "recall": 0.9361,
+      "f1": 0.8683,
+      "accuracy": 0.8694,
+      "threshold_used": 0.55
+    },
+    {
+      "chip_name": "Bolivia_60373_S1Hand",
+      "split": "test",
+      "water_pixels": 12480,
+      "land_pixels": 186539,
+      "water_pct": 6.27,
+      "iou": 0.6906,
+      "precision": 0.813,
+      "recall": 0.821,
+      "f1": 0.817,
+      "accuracy": 0.9769,
+      "threshold_used": 0.55
+    },
+    {
+      "chip_name": "Bolivia_76104_S1Hand",
+      "split": "test",
+      "water_pixels": 5,
+      "land_pixels": 190960,
+      "water_pct": 0.0,
+      "iou": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "accuracy": 1.0,
+      "threshold_used": 0.55
+    }
+  ]
+}
